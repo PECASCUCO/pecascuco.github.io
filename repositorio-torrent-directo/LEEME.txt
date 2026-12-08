@@ -1,0 +1,16 @@
+﻿Repositorio de Torrent Directo para Kodi 22
+Destino de publicación: PECASCUCO/pecascuco.github.io, rama main, carpeta torrent-directo.
+Fuente para Kodi: https://pecascuco.github.io/torrent-directo/
+
+Publicación
+Ejecuta «Publicar en GitHub.cmd» con Python y Git instalados. Si Git solicita acceso, inicia sesión con la cuenta autorizada para enviar cambios a ese repositorio. El script publica únicamente la carpeta torrent-directo.
+
+Instalación
+Después de publicar, descarga el ZIP repository.torrentdirecto de tu dispositivo. En Kodi, instálalo desde «Instalar desde un archivo ZIP» y abre «Instalar desde repositorio → Torrent Directo → Complementos de vídeo». Selecciona Torrent Directo. Si ya estaba instalado desde otro origen, elige la versión del repositorio nuevo en la ficha del complemento.
+
+Actualizaciones
+Genera un ZIP de Torrent Directo con una versión superior y ejecuta:
+    python generar_repositorio.py "ruta\plugin.video.torrentdirecto-NUEVA_VERSION.zip"
+Después ejecuta de nuevo «Publicar en GitHub.cmd». El script actualiza los índices desde los que Kodi detecta las versiones.
+
+Paquetes de Kodi incluidos: Torrent Directo, Elementum por plataforma, TMDb Helper, The Movie Database Python, Embuary Info, el tema Estuary para Torrent Directo y los módulos que necesitan. Se usan las API internas y Pillow de Kodi 22.
