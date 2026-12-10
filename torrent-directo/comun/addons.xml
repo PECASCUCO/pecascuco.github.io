@@ -173,13 +173,12 @@ v3.0.0 (2024-04-17)
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.torrentdirecto" name="Torrent Directo" version="1.7.14" provider-name="Torrent Directo">
+  <addon id="plugin.video.torrentdirecto" name="Torrent Directo" version="2.0.11" provider-name="Torrent Directo">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
-      <import addon="plugin.video.elementum" version="0.1.116" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
       <import addon="plugin.video.themoviedb.helper" version="5.4.16" />
-      <import addon="script.embuary.info" version="2.0.8" optional="true" />
+      <import addon="script.embuary.info" version="2.0.10" optional="true" />
     </requires>
     <extension point="xbmc.python.pluginsource" library="addon.py">
       <provides>video</provides>
@@ -188,9 +187,9 @@ v3.0.0 (2024-04-17)
     <extension point="xbmc.addon.metadata">
       <summary lang="es_ES">Reproduce torrents en Kodi</summary>
       <summary lang="en_GB">Play torrents in Kodi</summary>
-      <description lang="es_ES">Explora y reproduce películas y series con Elementum.</description>
-      <description lang="en_GB">Browse and play movies and TV shows with Elementum.</description>
-      <platform>all</platform>
+      <description lang="es_ES">Reproduce películas y series con un motor BitTorrent integrado en Windows y Android.</description>
+      <description lang="en_GB">Browse and play movies and TV shows with an integrated BitTorrent engine on Windows and Android.</description>
+      <platform>windows android</platform>
     </extension>
   </addon>
   <addon id="script.embuary.info" name="Embuary Info" version="2.0.8" provider-name="sualfred">
