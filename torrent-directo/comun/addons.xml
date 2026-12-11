@@ -545,7 +545,7 @@ v3.0.0 (2024-04-17)
       </assets>
     </extension>
   </addon>
-  <addon id="skin.freeflix" version="1.0.9" name="Freeflix" provider-name="Freeflix">
+  <addon id="skin.freeflix" version="1.0.10" name="Freeflix" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.4.0" optional="true" />
       <import addon="plugin.video.torrentdirecto" version="2.0.25" />
