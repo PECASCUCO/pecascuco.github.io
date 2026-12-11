@@ -173,7 +173,7 @@ v3.0.0 (2024-04-17)
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.torrentdirecto" name="Torrent Directo" version="2.0.25" provider-name="Torrent Directo">
+  <addon id="plugin.video.torrentdirecto" name="Torrent Directo" version="2.0.26" provider-name="Torrent Directo">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
