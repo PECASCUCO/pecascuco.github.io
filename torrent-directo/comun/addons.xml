@@ -173,7 +173,7 @@ v3.0.0 (2024-04-17)
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.torrentdirecto" name="Torrent Directo" version="2.0.21" provider-name="Torrent Directo">
+  <addon id="plugin.video.torrentdirecto" name="Torrent Directo" version="2.0.22" provider-name="Torrent Directo">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -543,6 +543,27 @@ v3.0.0 (2024-04-17)
       <assets>
         <icon>resources/icon.png</icon>
       </assets>
+    </extension>
+  </addon>
+  <addon id="skin.freeflix" version="1.0.0" name="Freeflix" provider-name="Freeflix">
+    <requires>
+      <import addon="script.skinshortcuts" version="0.4.0" optional="true" />
+      <import addon="plugin.video.torrentdirecto" version="2.0.22" />
+    </requires>
+    <extension point="xbmc.gui.skin" debugging="false">
+      <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <platform>all</platform>
+      <license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+      <forum />
+      <source />
+      <assets>
+        <icon>resources/icon.png</icon>
+        <fanart>resources/fanart.jpg</fanart>
+      </assets>
+      <summary lang="es_ES">Skin para Kodi con accesos a Torrent Directo.</summary>
+      <summary lang="en_GB">Kodi skin with shortcuts to Torrent Directo.</summary>
     </extension>
   </addon>
   <addon id="skin.torrentdirecto" version="1.0.0" name="Estuary para Torrent Directo" provider-name="phil65, Ichabod Fletchman">
