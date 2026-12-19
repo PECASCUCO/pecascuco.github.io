@@ -806,9 +806,9 @@ v3.0.0 (2024-04-17)
   <addon id="repository.torrentdirecto" name="Freeflix" version="1.0.4" provider-name="PECASCUCO">
     <extension point="xbmc.addon.repository" name="Freeflix">
       <dir>
-        <info>https://pecascuco.github.io/kodi/torrent-directo/comun/addons.xml</info>
-        <checksum verify="sha256">https://pecascuco.github.io/kodi/torrent-directo/comun/addons.xml.sha256</checksum>
-        <datadir>https://pecascuco.github.io/kodi/torrent-directo/comun/packages/</datadir>
+        <info>https://pecascuco.github.io/torrent-directo/comun/addons.xml</info>
+        <checksum verify="sha256">https://pecascuco.github.io/torrent-directo/comun/addons.xml.sha256</checksum>
+        <datadir>https://pecascuco.github.io/torrent-directo/comun/packages/</datadir>
       </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
