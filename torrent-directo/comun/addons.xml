@@ -816,7 +816,7 @@ v3.0.0 (2024-04-17)
       <platform>windows android</platform>
     </extension>
   </addon>
-  <addon id="script.freeflix.installer" name="Freeflix" version="1.1.43013" provider-name="Freeflix">
+  <addon id="script.freeflix.installer" name="Freeflix" version="1.0.43013" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
