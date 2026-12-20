@@ -141,7 +141,7 @@ v3.0.0 (2024-04-17)
       <description lang="zh_TW">themoviedb.org是一個免費和開放的電影資料庫。它是完全由與您一樣的廣大使用者來更新資訊。 TMDb目前擁有數以百萬計的使用人次並且有著強大的API，許多受歡迎的媒體中心平台像Kodi藉由TMDb獲取電影的數據資料庫，海報和影片資訊，以豐富使用者體驗。</description>
     </extension>
   </addon>
-  <addon id="plugin.video.freeflix" name="Freeflix" version="2.9.2" provider-name="pecascuco">
+  <addon id="plugin.video.freeflix" name="Freeflix" version="2.9.5" provider-name="pecascuco">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -589,7 +589,7 @@ v3.0.0 (2024-04-17)
       </assets>
     </extension>
   </addon>
-  <addon id="skin.freeflix" version="1.18.8" name="Freeflix Arcade 90s" provider-name="Freeflix">
+  <addon id="skin.freeflix" version="1.18.10" name="Freeflix Arcade 90s" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.4.0" optional="true" />
       <import addon="plugin.video.freeflix" version="2.9.0" />
@@ -816,7 +816,7 @@ v3.0.0 (2024-04-17)
       <platform>windows android</platform>
     </extension>
   </addon>
-  <addon id="script.freeflix.installer" name="Freeflix" version="1.1.43014" provider-name="Freeflix">
+  <addon id="script.freeflix.installer" name="Freeflix" version="1.1.43019" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
