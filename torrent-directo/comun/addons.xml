@@ -163,7 +163,7 @@ v3.0.0 (2024-04-17)
       <platform>windows android</platform>
     </extension>
   </addon>
-  <addon id="plugin.video.freeflix.directo" version="1.6.1" name="FreeFlix En directo" provider-name="PECASCUCO">
+  <addon id="plugin.video.freeflix.directo" version="1.6.3" name="FreeFlix En directo" provider-name="PECASCUCO">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="plugin.video.freeflix" version="2.9.0" />
@@ -816,7 +816,7 @@ v3.0.0 (2024-04-17)
       <platform>windows android</platform>
     </extension>
   </addon>
-  <addon id="script.freeflix.installer" name="Freeflix" version="1.1.43317" provider-name="Freeflix">
+  <addon id="script.freeflix.installer" name="Freeflix" version="1.1.43319" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
