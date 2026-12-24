@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.67" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.68" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -43,10 +43,10 @@
       <source>https://www.themoviedb.org/</source>
     </extension>
   </addon>
-  <addon id="skin.freeflix.lite" version="1.2.26" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
+  <addon id="skin.freeflix.lite" version="1.2.27" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.5.0" optional="true" />
-      <import addon="plugin.video.freeflix.lite" version="3.0.66" />
+      <import addon="plugin.video.freeflix.lite" version="3.0.68" />
     </requires>
     <extension point="xbmc.gui.skin" debugging="false">
       <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
