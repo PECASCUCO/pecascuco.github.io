@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.70" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.72" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -45,7 +45,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.freeflix.lite.installer" name="Instalador Freeflix Lite" version="1.0.0" provider-name="PECASCUCO">
+  <addon id="script.freeflix.lite.installer" name="Instalador Freeflix Lite" version="1.0.2" provider-name="PECASCUCO">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -54,7 +54,7 @@
     </extension>
     <extension point="xbmc.addon.metadata">
       <summary lang="es_ES">Instala y comprueba la última versión publicada de Freeflix Lite</summary>
-      <description lang="es_ES">Prepara Freeflix Lite, la skin, Artwork, el tema de sonidos Cyberpunk y las dependencias con el gestor de complementos de Kodi. Conserva tus datos y preferencias y verifica la versión publicada en el repositorio.</description>
+      <description lang="es_ES">Prepara Freeflix Lite, la skin, Artwork, el tema de sonidos Cyberpunk y las dependencias con el gestor de complementos de Kodi. Conserva tus datos y preferencias, verifica la versión publicada en el repositorio y pregunta por el permiso de diagnósticos opcionales.</description>
       <platform>all</platform>
       <license>GPL-2.0-or-later</license>
       <source>https://pecascuco.github.io/torrent-directo/</source>
