@@ -43,7 +43,7 @@
       <source>https://www.themoviedb.org/</source>
     </extension>
   </addon>
-  <addon id="skin.freeflix.lite" version="1.2.23" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
+  <addon id="skin.freeflix.lite" version="1.2.25" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.5.0" optional="true" />
       <import addon="plugin.video.freeflix.lite" version="3.0.65" />
