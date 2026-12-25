@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.76" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.77" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
       <import addon="plugin.video.themoviedb.helper" version="5.4.16" />
-      <import addon="script.embuary.info" version="2.0.10" optional="true" />
       <import addon="script.module.freeflix.artwork" version="1.2.6" optional="true" />
     </requires>
     <extension point="xbmc.python.pluginsource" library="default.py">
