@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.72" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.73" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -12,9 +12,10 @@
       <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-      <summary lang="es_ES">Prueba de integración de catálogo y directo</summary>
-      <description lang="es_ES">Integración experimental; sin validación real en Kodi. Mantenga los addons originales.</description>
+      <summary lang="es_ES">Catálogo de películas, series y Directo de Freeflix</summary>
+      <description lang="es_ES">Freeflix Lite con catálogo sincronizado, guía y motor integrado de Directo para Android y Android TV.</description>
       <platform>all</platform>
+      <license>Incluye Outpace AGPL-3.0-or-later; código fuente y licencia adjuntos.</license>
     </extension>
     <extension point="xbmc.service" library="service.py" />
   </addon>
@@ -31,7 +32,7 @@
       <platform>all</platform>
     </extension>
   </addon>
-  <addon id="resource.uisounds.freeflix-cyberpunk" name="Freeflix Cyberpunk - sonidos" version="1.0.0" provider-name="Freeflix">
+  <addon id="resource.uisounds.freeflix-cyberpunk" name="Freeflix Cyberpunk - sonidos" version="1.0.1" provider-name="Freeflix">
     <requires>
       <import addon="kodi.resource" version="1.0.0" />
     </requires>
@@ -72,7 +73,7 @@
       <source>https://www.themoviedb.org/</source>
     </extension>
   </addon>
-  <addon id="skin.freeflix.lite" version="1.2.32" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
+  <addon id="skin.freeflix.lite" version="1.2.33" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.5.0" optional="true" />
       <import addon="plugin.video.freeflix.lite" version="3.0.70" />
