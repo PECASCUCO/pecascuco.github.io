@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.74" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.75" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -46,7 +46,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.freeflix.lite.installer" name="Instalador Freeflix Lite" version="1.0.2" provider-name="PECASCUCO">
+  <addon id="script.freeflix.lite.installer" name="Instalador Freeflix Lite" version="1.0.3" provider-name="PECASCUCO">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -73,7 +73,7 @@
       <source>https://www.themoviedb.org/</source>
     </extension>
   </addon>
-  <addon id="skin.freeflix.lite" version="1.2.33" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
+  <addon id="skin.freeflix.lite" version="1.2.34" name="Freeflix Skin Lite (pruebas)" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.5.0" optional="true" />
       <import addon="plugin.video.freeflix.lite" version="3.0.70" />
