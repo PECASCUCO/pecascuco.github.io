@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.73" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.74" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
