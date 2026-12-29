@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.deportes" name="Deportes" version="1.0.2" provider-name="Deportes">
+  <addon id="plugin.video.deportes" name="Deportes" version="1.0.3" provider-name="Deportes">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
