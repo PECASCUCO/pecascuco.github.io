@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="3.0.88" provider-name="Freeflix">
+  <addon id="plugin.video.freeflix.lite" name="Freeflix Lite" version="4.0.0" provider-name="Freeflix">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="metadata.themoviedb.org.python" version="4.0.0" />
@@ -11,14 +11,30 @@
       <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-      <summary lang="es_ES">Catálogo de películas, series y Directo de Freeflix</summary>
-      <description lang="es_ES">Freeflix Lite con catálogo sincronizado, guía y motor integrado de Directo para Android y Android TV.</description>
+      <summary lang="es_ES">Catálogo de películas y series de Freeflix</summary>
+      <description lang="es_ES">Freeflix Lite para películas y series, sin canales ni motor de Directo.</description>
       <platform>all</platform>
-      <license>Incluye Outpace AGPL-3.0-or-later; código fuente y licencia adjuntos.</license>
     </extension>
     <extension point="xbmc.service" library="service.py" />
   </addon>
-  <addon id="repository.torrentdirecto" name="Freeflix Lite" version="1.0.6" provider-name="PECASCUCO">
+  <addon id="plugin.video.pecas.deportes" name="Deportes" version="1.0.1" provider-name="Deportes">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="es_ES">Reproductor de listas de deportes autorizadas</summary>
+      <description lang="es_ES">Lista configurable en Pastebin o PlainRaw; reproducción HTTPS y motor Android incluido. Sin cuenta.</description>
+      <platform>all</platform>
+      <license>AGPL-3.0-or-later (motor; código fuente correspondiente y licencia incluidos)</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.torrentdirecto" name="Freeflix Lite" version="1.0.7" provider-name="PECASCUCO">
     <extension point="xbmc.addon.repository" name="Freeflix Lite">
       <dir>
         <info>https://pecascuco.github.io/torrent-directo/comun/addons.xml</info>
@@ -45,7 +61,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.freeflix.lite.installer" name="Instalador Freeflix Lite" version="1.0.5" provider-name="PECASCUCO">
+  <addon id="script.freeflix.lite.installer" name="Instalador Freeflix Lite" version="1.0.6" provider-name="PECASCUCO">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -72,7 +88,7 @@
       <source>https://www.themoviedb.org/</source>
     </extension>
   </addon>
-  <addon id="skin.freeflix.lite" version="1.2.41" name="Freeflix Skin Lite" provider-name="Freeflix">
+  <addon id="skin.freeflix.lite" version="1.2.95" name="Freeflix Skin Lite" provider-name="Freeflix">
     <requires>
       <import addon="script.skinshortcuts" version="0.5.0" optional="true" />
       <import addon="plugin.video.freeflix.lite" version="3.0.70" />
