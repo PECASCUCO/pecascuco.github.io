@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="plugin.video.deportes" name="Deportes" version="1.0.5" provider-name="Deportes">
+  <addon id="plugin.video.deportes" name="Deportes" version="1.0.6" provider-name="Deportes">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -9,7 +9,7 @@
     </extension>
     <extension point="xbmc.addon.metadata">
       <summary lang="es_ES">Reproductor de listas de deportes autorizadas</summary>
-      <description lang="es_ES">Lista de canales autorizados alojada en Qwenvo; reproducción HTTPS y motor Android incluido. Sin cuenta.</description>
+      <description lang="es_ES">Lista de canales autorizados predeterminada alojada en Qwenvo; permite introducir otra lista HTTPS autorizada; reproducción HTTPS y motor Android incluido. Sin cuenta.</description>
       <platform>all</platform>
       <license>AGPL-3.0-or-later (motor; código fuente correspondiente y licencia incluidos)</license>
       <assets>
